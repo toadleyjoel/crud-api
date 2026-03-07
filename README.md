@@ -18,7 +18,7 @@ This is a CRUD API (Create, Read, Update, Delete) that manages character records
 - Perform database operations using custom queries
 
 ## Demo Video
-**[Insert the link to your OneDrive demo video here]**
+**[[Demo video link](https://uncg-my.sharepoint.com/:v:/g/personal/jxpickett_uncg_edu/IQBScWi_FEBHQYQBa8sT6T3yAQjzGG-XQ5h-k1hGa6A3_PI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=TISJDx)]**
 
 ## Technology Stack
 | Technology | Purpose |
