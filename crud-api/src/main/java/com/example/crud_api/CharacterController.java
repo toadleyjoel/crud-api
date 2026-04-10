@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
-@RequestMapping("/characters")
+@RequestMapping("/api/characters") // updated to not conflict with new MVC functionality
 public class CharacterController {
 
     @Autowired

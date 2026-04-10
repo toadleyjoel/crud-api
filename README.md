@@ -1,11 +1,14 @@
 # crud-api
-CRUD API Assignment for CSC-340
+(MVC) CRUD API Assignment for CSC-340
 
 A RESTful API for managing a character database, built with Spring Boot, Spring Data JPA, and PostgreSQL. This project was built for CSC-340.
+
+Now includes MVC functionality!
 
 ## Table of Contents
 - [What is This Project?](#what-is-this-project)
 - [Demo Video](#demo-video)
+- [MVC Demo Video](#mvc-demo-video)
 - [Technology Stack](#technology-stack)
 - [Installation & Setup](#installation--setup)
 - [API Endpoints](#api-endpoints)
@@ -19,6 +22,9 @@ This is a CRUD API (Create, Read, Update, Delete) that manages character records
 
 ## Demo Video
 **[[Demo video link](https://uncg-my.sharepoint.com/:v:/g/personal/jxpickett_uncg_edu/IQBScWi_FEBHQYQBa8sT6T3yAQjzGG-XQ5h-k1hGa6A3_PI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=TISJDx)]**
+
+## MVC Demo Video
+**[[Demo video link](https://uncg-my.sharepoint.com/:v:/g/personal/jxpickett_uncg_edu/IQD-jvwcMR1cSoswBPXm4xBeAW-f0LHppOJYFSaCa7SY5p4?e=0SGLe9)]**
 
 ## Technology Stack
 | Technology | Purpose |
@@ -131,7 +137,7 @@ curl -X PUT http://localhost:8080/characters/1 \
   -H "Content-Type: application/json" \
   -d '{
     "name": "Kuromi",
-    "description": "a rebellious character with a criminal streak and a hidden girly side. The dark counterpart to My Melody.",
+    "description": "A rebellious character with a criminal streak and a hidden girly side. The dark counterpart to My Melody.",
     "universe": "My Melody",
     "species": "Rabbit"
   }'
